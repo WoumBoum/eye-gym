@@ -137,3 +137,7 @@ MIT License - See [LICENSE](LICENSE) for details.
 
 - Built with [React](https://react.dev/) and [Vite](https://vitejs.dev/)
 - PWA support via [vite-plugin-pwa](https://vite-pwa-org.netlify.app/)
+
+---
+
+Made by [WoumBoum](https://github.com/WoumBoum), also the creator of [Syllo Edu](https://syllo-edu.app), a PDF reader with a voice AI tutor for studying.
